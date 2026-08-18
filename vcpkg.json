@@ -1,0 +1,8 @@
+{
+	"name": "duckdb",
+	"version-string": "0.1.0",
+	"builtin-baseline": "9f8f0c7bfa1a8f393cd4da3f49c1163d7daa774f",
+	"dependencies": [
+		"duckdb"
+	]
+}
